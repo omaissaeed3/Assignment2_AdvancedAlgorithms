@@ -1,0 +1,26 @@
+{
+  "threshold": 0.5,
+  "accuracy": 0.6554671080774452,
+  "precision": 0.7404483928089078,
+  "recall": 0.7141182429987698,
+  "f1": 0.7270450074779162,
+  "roc_auc": 0.6855729528999761,
+  "confusion_matrix": [
+    [
+      21143,
+      17296
+    ],
+    [
+      19753,
+      49342
+    ]
+  ],
+  "class_weight": "balanced",
+  "target_column": "FLAG_OWN_REALTY",
+  "dropped_sensitive_columns": [
+    "CODE_GENDER"
+  ],
+  "n_train": 430133,
+  "n_test": 107534,
+  "recommended_threshold_by_f1": 0.25
+}
